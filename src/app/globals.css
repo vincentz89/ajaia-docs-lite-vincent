@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.ProseMirror {
+  outline: none;
+  min-height: 460px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1e293b;
+}
+
+.ProseMirror > * + * {
+  margin-top: 0.75rem;
+}
+
+.ProseMirror h1 {
+  font-size: 1.875rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #0f172a;
+  margin-top: 1.25rem;
+}
+
+.ProseMirror h2 {
+  font-size: 1.45rem;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 1.1rem;
+}
+
+.ProseMirror h3 {
+  font-size: 1.2rem;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 1rem;
+}
+
+.ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+}
+
+.ProseMirror li > p {
+  margin: 0.25rem 0;
+}
+
+.ProseMirror u {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ProseMirror strong {
+  font-weight: 700;
+}
+
+.ProseMirror em {
+  font-style: italic;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: "Start typing your document...";
+  color: #94a3b8;
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
